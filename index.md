@@ -11,13 +11,13 @@ hide_h1: true
   <span class="hero-eyebrow">Community-maintained · not officially affiliated with TakeProfit</span>
   <h1>A Python-based language for <span class="accent">trading indicators</span></h1>
   <p class="hero-sub">
-    Indie runs natively on the <a href="https://takeprofit.com/" target="_blank" rel="noopener">TakeProfit</a>
+    Indie runs natively on the <a href="https://charting.com/" target="_blank" rel="noopener">TakeProfit</a>
     charting platform. It reuses familiar Python syntax and adds decorators, series
     types, and a drawing API built specifically for financial charts — so every
     built-in indicator on the platform is, in fact, written in Indie.
   </p>
   <div class="hero-cta">
-    <a class="btn btn-primary" href="https://takeprofit.com/" target="_blank" rel="noopener">Open TakeProfit</a>
+    <a class="btn btn-primary" href="https://charting.com/" target="_blank" rel="noopener">Open TakeProfit</a>
     <a class="btn btn-ghost" href="{{ site.baseurl }}/docs/indie-language-reference.html">Read the language reference</a>
   </div>
   <p class="hero-meta">Free to start · no installation, indicators run in the browser</p>
@@ -141,7 +141,7 @@ def Main(self):
   <h2>Build your first indicator</h2>
   <p>TakeProfit is free to start — indicators run in the browser, no local setup required.</p>
   <div class="hero-cta">
-    <a class="btn btn-primary" href="https://takeprofit.com/" target="_blank" rel="noopener">Open TakeProfit</a>
+    <a class="btn btn-primary" href="https://charting.com/" target="_blank" rel="noopener">Open TakeProfit</a>
     <a class="btn btn-ghost" href="https://github.com/Indie-programming-language/indie-programming-language.github.io" target="_blank" rel="noopener">Browse this project on GitHub</a>
   </div>
 </div>
