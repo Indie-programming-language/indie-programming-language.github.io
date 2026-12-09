@@ -8,7 +8,7 @@ hide_h1: true
 ---
 
 # Alert Limitations, Delivery, and History
-Source: https://takeprofit.com/docs/guide/alerts/Alert-limitations-delivery-history
+Source: https://charting.com/docs/guide/alerts/Alert-limitations-delivery-history
 
 
 
@@ -73,7 +73,7 @@ Each alert in your list displays:
 
 
 # Alert Trigger Criteria
-Source: https://takeprofit.com/docs/guide/alerts/Alert-trigger-criteria
+Source: https://charting.com/docs/guide/alerts/Alert-trigger-criteria
 
 This guide provides a detailed description of the various alert trigger criteria available in the **TakeProfit** platform. Understanding these criteria will help you set up alerts that align with your trading strategies and preferences, allowing you to respond promptly to market changes.
 
@@ -575,7 +575,7 @@ Effectively using the various alert trigger criteria in the **TakeProfit** platf
 
 
 # Creating and Managing Alerts
-Source: https://takeprofit.com/docs/guide/alerts/Alerts-overview
+Source: https://charting.com/docs/guide/alerts/Alerts-overview
 
 
 
@@ -674,7 +674,7 @@ When working with charts, you can access additional alert configuration options 
 
 
 # Discord Notifications via webhook
-Source: https://takeprofit.com/docs/guide/alerts/Discord-webhook
+Source: https://charting.com/docs/guide/alerts/Discord-webhook
 
 This guide will help you configure automatic notifications from the **TakeProfit** platform to **Discord** using Webhook. This will allow you to receive timely alerts directly on your Discord server, enhancing your work efficiency.
 
@@ -827,7 +827,7 @@ If you have any questions or need additional assistance, refer to the official D
 
 * [Discord Developer Portal — Webhook Documentation](https://discord.com/developers/docs/resources/webhook)
 * [Discord Embed Visualizer](https://leovoel.github.io/embed-visualizer/) — a tool for previewing Embeds.
-* [TakeProfit — Official Website](https://takeprofit.com/)
+* [charting.com — Official Website](https://charting.com/)
 * [JSON Validator](https://jsonlint.com/)
 
 ***
@@ -836,7 +836,7 @@ If you have any questions or need additional assistance, refer to the official D
 
 
 # Using Variables in Alerts
-Source: https://takeprofit.com/docs/guide/alerts/How-use-variable-InAlert
+Source: https://charting.com/docs/guide/alerts/How-use-variable-InAlert
 
 
 
@@ -903,7 +903,7 @@ You can’t change the number — `src2` or other variants don’t exist.</Note>
 
 
 # Telegram Notifications
-Source: https://takeprofit.com/docs/guide/alerts/Telegram-alerts
+Source: https://charting.com/docs/guide/alerts/Telegram-alerts
 
 
 
@@ -941,7 +941,7 @@ For advanced users wanting customization:
 
 
 # Telegram Notifications via webhook
-Source: https://takeprofit.com/docs/guide/alerts/Telegram-webhook
+Source: https://charting.com/docs/guide/alerts/Telegram-webhook
 
 This guide will help you configure automatic notifications from the **TakeProfit** platform to **Telegram** using your own bot and Webhook. This allows you to receive timely alerts directly in the messenger, enhancing your workflow efficiency.
 
@@ -1172,7 +1172,7 @@ If you encounter questions or difficulties, refer to the official Telegram Bot A
 **Useful Links:**
 
 * [Telegram Bot API Documentation](https://core.telegram.org/bots/api#sendmessage)
-* [TakeProfit — Official Website](https://takeprofit.com/)
+* [charting.com — Official Website](https://charting.com/)
 * [JSON Validator](https://jsonlint.com/)
 
 ***
@@ -1181,7 +1181,7 @@ If you encounter questions or difficulties, refer to the official Telegram Bot A
 
 
 # Webhook Notifications Basics
-Source: https://takeprofit.com/docs/guide/alerts/Webhook-notifications
+Source: https://charting.com/docs/guide/alerts/Webhook-notifications
 
 Webhooks allow you to automate the transfer of data and notifications from the **TakeProfit** platform to other applications and services in real-time. This guide will help you set up notifications via webhooks in TakeProfit for integration with various services such as Telegram, Discord, Slack, or your own servers.
 
@@ -1406,7 +1406,7 @@ Setting up notifications via webhooks in the **TakeProfit** platform provides po
 
 
 # null
-Source: https://takeprofit.com/docs/guide/changelog
+Source: https://charting.com/docs/guide/changelog
 
 
 
@@ -1417,11 +1417,11 @@ Source: https://takeprofit.com/docs/guide/changelog
 
   Highlights include:
 
-  * **Second-based [timeframes](https://takeprofit.com/docs/guide/platform/chart-widget/Chart-timeframes)** for more precise short-term analysis and tighter alignment between price action, entries, exits, and alerts.
-  * **[Widget Linking](https://takeprofit.com/docs/guide/getting-started/Widget-Hub#widget-linking): Indicators Toggle** to keep indicator sets in sync across multiple charts.
-  * **[Chart Settings](https://takeprofit.com/docs/guide/platform/chart-widget/Chart-settings) Templates** to quickly reuse your favorite visual setups.
+  * **Second-based [timeframes](https://charting.com/docs/guide/platform/chart-widget/Chart-timeframes)** for more precise short-term analysis and tighter alignment between price action, entries, exits, and alerts.
+  * **[Widget Linking](https://charting.com/docs/guide/getting-started/Widget-Hub#widget-linking): Indicators Toggle** to keep indicator sets in sync across multiple charts.
+  * **[Chart Settings](https://charting.com/docs/guide/platform/chart-widget/Chart-settings) Templates** to quickly reuse your favorite visual setups.
   * A **refactored chart engine** with better drawing performance, geometry handling, and stability.
-  * **Smarter [MCP Search](https://takeprofit.com/docs/indie/Mcp-server/Mcp-server-guide)** to explore concepts, or search for exact terms when you know what you're looking for — all without pulling unnecessary content into context.
+  * **Smarter [MCP Search](https://charting.com/docs/indie/Mcp-server/Mcp-server-guide)** to explore concepts, or search for exact terms when you know what you're looking for — all without pulling unnecessary content into context.
 
   <Accordion title="Improvements">
     - Post preview aspect ratio — post previews in the main feed now display with their original aspect ratio instead of a fixed 1:2 crop, making the feed feel more dynamic and natural.
@@ -1448,10 +1448,10 @@ Source: https://takeprofit.com/docs/guide/changelog
 
   This month we’re rolling out new DEX market sources, improved widget linking, the new community Feed widget, and Indie® enhancements.
 
-  * **Widget Linking — symbols, chart type, timeframes.** Create [linked groups](https://takeprofit.com/docs/guide/getting-started/Widget-Hub#widget-linking) to sync symbols, chart type, and timeframes across charts (more parameters coming). To change a symbol, click the ticker on the chart to open Search — or just start typing.
+  * **Widget Linking — symbols, chart type, timeframes.** Create [linked groups](https://charting.com/docs/guide/getting-started/Widget-Hub#widget-linking) to sync symbols, chart type, and timeframes across charts (more parameters coming). To change a symbol, click the ticker on the chart to open Search — or just start typing.
   * **New DEX integrations — Hyperliquid & Aster.** Low-latency, real-time feeds now power custom indicators, technical analysis, and sophisticated alert setups.
-  * **Feed Widget.** Add the [Feed widget](https://takeprofit.com/docs/guide/platform/feed-widget/feed-widget) to your workspace and follow what’s happening in the TakeProfit community without leaving your charts.
-  * **Indie® & indicator updates.** Color parameters via [`@param.color`](https://takeprofit.com/docs/indie/Library-reference/package-indie#decor_param_color), updated [ZigZag example](https://takeprofit.com/docs/indie/Library-reference/package-indie), and [`enumerate`](https://takeprofit.com/docs/indie/Library-reference/builtins#enumerate) support in Indie® .
+  * **Feed Widget.** Add the [Feed widget](https://charting.com/docs/guide/platform/feed-widget/feed-widget) to your workspace and follow what’s happening in the TakeProfit community without leaving your charts.
+  * **Indie® & indicator updates.** Color parameters via [`@param.color`](https://charting.com/docs/indie/Library-reference/package-indie#decor_param_color), updated [ZigZag example](https://charting.com/docs/indie/Library-reference/package-indie), and [`enumerate`](https://charting.com/docs/indie/Library-reference/builtins#enumerate) support in Indie® .
 
   <Accordion title="Improvements">
     - Widget Linking: enhanced channels with new toggles for quicker control
@@ -1552,17 +1552,17 @@ Source: https://takeprofit.com/docs/guide/changelog
 
   **Fibonacci Time Zone** places vertical lines at Fibonacci intervals (1, 2, 3, 5, 8, 13, 21…) to highlight moments when pivots or accelerations are more likely.
 
-  Learn more about the new and existing tools in the [Fibonacci tools](https://takeprofit.com/docs/guide/platform/chart-widget/Fibonacci-tools) section of our guide.
+  Learn more about the new and existing tools in the [Fibonacci tools](https://charting.com/docs/guide/platform/chart-widget/Fibonacci-tools) section of our guide.
 
   ### MCP now works across more surfaces
 
   Model Context Protocol support now includes Claude Code CLI, Cursor, and VSCode integrations, plus live browser support. If you’re on a free Claude account without remote MCP, you can use `mcp-remote` to run local tools.\
-  **Learn more:** [MCP Server Guide](https://takeprofit.com/docs/indie/Mcp-server/Mcp-server-guide)
+  **Learn more:** [MCP Server Guide](https://charting.com/docs/indie/Mcp-server/Mcp-server-guide)
 
   ### Widget linking channels
 
   Widgets can now be grouped via numbered channels **1–4** (each with a fixed color). A widget links only with others set to the same number (1↔1, 2↔2, etc.), while the **“–”** option unlinks it. Within a channel you can sync instrument, timeframe, crosshair, and range for cleaner multi-chart layouts and faster workspace control.\
-  **Learn more:** [Widget Hub → Widget Linking](https://takeprofit.com/docs/guide/getting-started/Widget-Hub#widget-linking)
+  **Learn more:** [Widget Hub → Widget Linking](https://charting.com/docs/guide/getting-started/Widget-Hub#widget-linking)
 
   <Accordion title="Improvements">
     * **Search:** new animation when adding a security from results
@@ -1663,18 +1663,18 @@ Source: https://takeprofit.com/docs/guide/changelog
 
   ### Born to Earn
 
-  We’re introducing a major new initiative — [**Born to Earn**](https://takeprofit.com/born-to-earn) — designed to shift platform growth into the hands of creators rather than ads.
+  We’re introducing a major new initiative — [**Born to Earn**](https://charting.com/born-to-earn) — designed to shift platform growth into the hands of creators rather than ads.
 
-  * **[Lifetime Revenue Share: Up to 50%](https://takeprofit.com/monetization)**\
+  * **[Lifetime Revenue Share: Up to 50%](https://charting.com/monetization)**\
     Share links with your ID. Every user who signs up is permanently tied to your account, generating lifetime revenue share.
 
-  * **[Sell Indicators with 0% Fees for Invited Users](https://takeprofit.com/monetization)**\
+  * **[Sell Indicators with 0% Fees for Invited Users](https://charting.com/monetization)**\
     Build with Indie®, set your own price, and earn recurring subscription revenue — with 0% fees for invited users.
 
-  * **[Paywall. 0% Fees vs Substack’s 13.6%](https://takeprofit.com/monetization)**\
+  * **[Paywall. 0% Fees vs Substack’s 13.6%](https://charting.com/monetization)**\
     Launch a private hub for exclusive posts, charts, financials, or videos. Keep 100% of revenue from your invited audience.
 
-  * **[Ambassador Program — Born to Earn: MAXX](https://takeprofit.com/born-to-earn)**\
+  * **[Ambassador Program — Born to Earn: MAXX](https://charting.com/born-to-earn)**\
     For influential traders ready to go all‑in with TakeProfit. Get 0% platform fees, 50% lifetime revenue share, and VIP perks.
 
   <Accordion title="Improvements">
@@ -1696,9 +1696,9 @@ Source: https://takeprofit.com/docs/guide/changelog
 <Update label="2025-07-10" icon="lucide:list">
   ### Platform & Theming Updates
 
-  We've been hard at work on **Indie®** — check out the full Indie changelog [here →](https://takeprofit.com/docs/indie/Changelog)
+  We've been hard at work on **Indie®** — check out the full Indie changelog [here →](https://charting.com/docs/indie/Changelog)
 
-  We're also preparing light theme support across the platform. As part of that work, you can now fine-tune the [visual style of your chart](https://takeprofit.com/docs/guide/platform/chart-widget/Chart-settings#style-tab) — adjust background, text, grid, and candle colors to better match your workflow or theme preference.
+  We're also preparing light theme support across the platform. As part of that work, you can now fine-tune the [visual style of your chart](https://charting.com/docs/guide/platform/chart-widget/Chart-settings#style-tab) — adjust background, text, grid, and candle colors to better match your workflow or theme preference.
 
   Color changes are preserved across sessions, and you can always reset to default when needed.
 
@@ -1740,18 +1740,18 @@ Source: https://takeprofit.com/docs/guide/changelog
 
   Each condition displays its own icon, so it's easier to visually recognize what's being tracked, even when several criteria are set.
 
-  As always, alerts support multiple delivery methods — from simple [Telegram notifications](https://takeprofit.com/docs/guide/alerts/Telegram-alerts) to [advanced webhooks in Telegram or Discord](https://takeprofit.com/docs/guide/alerts/Webhook-notifications).
+  As always, alerts support multiple delivery methods — from simple [Telegram notifications](https://charting.com/docs/guide/alerts/Telegram-alerts) to [advanced webhooks in Telegram or Discord](https://charting.com/docs/guide/alerts/Webhook-notifications).
 
   ### Hotkey Panel
 
   No need to dig through the guide every time you forget a shortcut. A new **Hotkey Panel** is now available at the bottom of the screen. To open it, click the **question mark icon** in the top-right corner and choose **Keyboard Shortcuts**.
 
   Currently, shortcuts are grouped into categories like **Essential** (Workspaces, Lists & Tables) and **Charts**, with more categories coming soon.\
-  You can also find the [full shortcut list in our guide](https://takeprofit.com/docs/guide/platform/chart-widget/Drawing-Tools-Keybord-Shortcuts).
+  You can also find the [full shortcut list in our guide](https://charting.com/docs/guide/platform/chart-widget/Drawing-Tools-Keybord-Shortcuts).
 
   <Accordion title="Improvements">
     * Added an illustrated panel to guide users through creating and managing alerts
-    * Updated monetization FAQ page → [https://takeprofit.com/monetization](https://takeprofit.com/monetization)
+    * Updated monetization FAQ page → [https://charting.com/monetization](https://charting.com/monetization)
     * Added ability to delete individual logs from the alert log panel
   </Accordion>
 
@@ -1821,11 +1821,11 @@ Source: https://takeprofit.com/docs/guide/changelog
   ### Enhanced Indicator Marketplace
 
   * **Redesigned Product Pages**: Indicator pages now feature a cleaner, post-like design for better readability
-  * **Direct Integration**: Added "Add to Chart" button for free and purchased indicators, allowing immediate use without leaving the marketplace. [See example](https://takeprofit.com/indicator/ehma-exponential-hull-moving-average-mastrocoin-83)
+  * **Direct Integration**: Added "Add to Chart" button for free and purchased indicators, allowing immediate use without leaving the marketplace. [See example](https://charting.com/indicator/ehma-exponential-hull-moving-average-mastrocoin-83)
 
   ### New Screener Data Columns
 
-  Added pre-market and post-market price ratio columns to the Screener, helping traders identify potential gap opportunities and overnight price action significance. [Learn more about Stock Screener](https://takeprofit.com/docs/guide/platform/stock-screener/Stock-screener-overview)
+  Added pre-market and post-market price ratio columns to the Screener, helping traders identify potential gap opportunities and overnight price action significance. [Learn more about Stock Screener](https://charting.com/docs/guide/platform/stock-screener/Stock-screener-overview)
 
   ### New Market Data Provider
 
@@ -1854,7 +1854,7 @@ Source: https://takeprofit.com/docs/guide/changelog
 
 
 # Community Tools Overview
-Source: https://takeprofit.com/docs/guide/community/Community-overview
+Source: https://charting.com/docs/guide/community/Community-overview
 
 
 
@@ -1867,23 +1867,23 @@ Whether you're looking to broadcast your market views, build a loyal following, 
 ## What You Can Do
 
 * **Publish Market Insights**\
-  Share your take on the markets in our [global feed](https://takeprofit.com/feed). From quick opinions to deep analytical posts -- you choose the format and audience.
+  Share your take on the markets in our [global feed](https://charting.com/feed). From quick opinions to deep analytical posts -- you choose the format and audience.
 
 * **Create & Share Stock Screens**\
-  Build custom stock screeners with our powerful [screening engine](/guide/platform/stock-screener/Stock-screener-sharing), then [share](https://takeprofit.com/screens) them with the community or embed them in your posts.
+  Build custom stock screeners with our powerful [screening engine](/guide/platform/stock-screener/Stock-screener-sharing), then [share](https://charting.com/screens) them with the community or embed them in your posts.
 
 * **Monetize Your Content**\
-  Launch paid posts or subscriptions using our built-in monetization system. Our [Born2Earn](https://takeprofit.com/born-to-earn) program rewards you for creating value -- whether you're an independent analyst or a full-time content creator.
+  Launch paid posts or subscriptions using our built-in monetization system. Our [Born2Earn](https://charting.com/born-to-earn) program rewards you for creating value -- whether you're an independent analyst or a full-time content creator.
 
 * **Publish & Sell Indicators**\
-  Share your custom indicators in the [Indicator Marketplace](https://takeprofit.com/indicators). Publish them for free to grow your audience, or offer premium access via subscription.
+  Share your custom indicators in the [Indicator Marketplace](https://charting.com/indicators). Publish them for free to grow your audience, or offer premium access via subscription.
 
 * **Earn Through Referrals**\
-  Already have an audience? Use your [personal referral link](https://takeprofit.com/monetization) to introduce them to TakeProfit and earn passive income when they subscribe.
+  Already have an audience? Use your [personal referral link](https://charting.com/monetization) to introduce them to TakeProfit and earn passive income when they subscribe.
 
 
 # Creating and Publishing Posts
-Source: https://takeprofit.com/docs/guide/community/Creating-publishing-posts
+Source: https://charting.com/docs/guide/community/Creating-publishing-posts
 
 
 
@@ -1964,11 +1964,11 @@ You can edit and delete any post at any time — even after publishing. This app
 <video />
 
 Every post can be shared via link. Shared links automatically include your **referral ID**, so if someone subscribes after reading your post, you earn **25%** of their payments for the lifetime of the subscription.\
-Share your work and [earn more](https://takeprofit.com/monetization).
+Share your work and [earn more](https://charting.com/monetization).
 
 
 # Unlocking Paid Posts
-Source: https://takeprofit.com/docs/guide/community/Unlocking-paid-posts
+Source: https://charting.com/docs/guide/community/Unlocking-paid-posts
 
 
 
@@ -1999,7 +1999,7 @@ Stay tuned for [updates](/guide/changelog).
 
 
 # Overview
-Source: https://takeprofit.com/docs/guide/getting-started/Overview
+Source: https://charting.com/docs/guide/getting-started/Overview
 
 
 
@@ -2051,7 +2051,7 @@ If you're new to TakeProfit, start here to learn the essentials and begin custom
 
 
 # Platform Search
-Source: https://takeprofit.com/docs/guide/getting-started/Platform-Search
+Source: https://charting.com/docs/guide/getting-started/Platform-Search
 
 
 
@@ -2156,7 +2156,7 @@ The search center is fully navigable by keyboard:
 
 
 # Profile Settings
-Source: https://takeprofit.com/docs/guide/getting-started/Profile-settings
+Source: https://charting.com/docs/guide/getting-started/Profile-settings
 
 
 
@@ -2208,7 +2208,7 @@ To manage your payment methods:
 
 * Set a default payment method
 
-* View the default payment notice: "This payment method will be used to pay for all purchases on [TakeProfit.com](http://TakeProfit.com)".
+* View the default payment notice: "This payment method will be used to pay for all purchases on [charting.com.com](https://charting.com)".
 
 ### Important Payment Information
 
@@ -2234,7 +2234,7 @@ To manage your payment methods:
 
 
 # Registration
-Source: https://takeprofit.com/docs/guide/getting-started/Registration
+Source: https://charting.com/docs/guide/getting-started/Registration
 
 
 
@@ -2298,7 +2298,7 @@ If you want to login using the email address associated with your social media a
 
    * Or copy and paste the verification link into your browser
 
-3. After verification, you'll be automatically redirected to [takeprofit.com](http://takeprofit.com).
+3. After verification, you'll be automatically redirected to [takeprofit.com](https://charting.com).
 
 ### Setting Up Your Username
 
@@ -2328,7 +2328,7 @@ Once you complete these steps, you'll have full access to:
 
 
 # Widget Hub
-Source: https://takeprofit.com/docs/guide/getting-started/Widget-Hub
+Source: https://charting.com/docs/guide/getting-started/Widget-Hub
 
 
 
@@ -2448,7 +2448,7 @@ Click on the **Link Widget** menu → choose **“–” (Unlinked)**.
 
 
 # Workspaces
-Source: https://takeprofit.com/docs/guide/getting-started/Workspaces
+Source: https://charting.com/docs/guide/getting-started/Workspaces
 
 
 
@@ -2555,7 +2555,7 @@ Check out the full [Keyboard Shortcuts Guide for Drawing Tools](/guide/platform/
 
 
 # Two-Factor Authentication (2FA)
-Source: https://takeprofit.com/docs/guide/getting-started/mfa
+Source: https://charting.com/docs/guide/getting-started/mfa
 
 
 
@@ -2666,7 +2666,7 @@ If errors persist, contact [TakeProfit Support](mailto:support@takeprofit.com).
 
 
 # Markets We Cover
-Source: https://takeprofit.com/docs/guide/market-data/Market-data-overview
+Source: https://charting.com/docs/guide/market-data/Market-data-overview
 
 
 
@@ -2754,7 +2754,7 @@ These instruments allow traders to apply technical analysis across both traditio
 
 
 # Born to Earn Maxx Program
-Source: https://takeprofit.com/docs/guide/monetization-tools/Ambassador-rules
+Source: https://charting.com/docs/guide/monetization-tools/Ambassador-rules
 
 
 
@@ -2834,7 +2834,7 @@ We're looking for serious ambassadors with real experience in driving traffic an
 
 
 # Born to Earn Overview
-Source: https://takeprofit.com/docs/guide/monetization-tools/Born-to-earn-overview
+Source: https://charting.com/docs/guide/monetization-tools/Born-to-earn-overview
 
 
 
@@ -2853,7 +2853,7 @@ Welcome to **Born to Earn** — your toolkit to monetize directly inside TakePro
 All tools are accessible via the **Monetization Hub**:
 
 > Go to your profile icon → **Monetization Hub**\
-> or visit [https://takeprofit.com/monetization](https://takeprofit.com/monetization)
+> or visit [https://charting.com/monetization](https://charting.com/monetization)
 
 You'll find:
 
@@ -2896,7 +2896,7 @@ Here's what each monetization stream includes:
 
 
 # How Payouts Work
-Source: https://takeprofit.com/docs/guide/monetization-tools/How-payouts-work
+Source: https://charting.com/docs/guide/monetization-tools/How-payouts-work
 
 
 
@@ -2941,11 +2941,11 @@ Visit the **Monetization Hub** or contact [affiliates@takeprofit.com](mailto:aff
 
 
 # Monetizing Posts
-Source: https://takeprofit.com/docs/guide/monetization-tools/Monetizing-posts
+Source: https://charting.com/docs/guide/monetization-tools/Monetizing-posts
 
 
 
-TakeProfit gives you the tools to turn your expertise into income through paid subscriptions. You can monetize a single post or create an ongoing membership for your readers -- all with zero commission through the [**Born to Earn** program](https://takeprofit.com/born-to-earn).
+TakeProfit gives you the tools to turn your expertise into income through paid subscriptions. You can monetize a single post or create an ongoing membership for your readers -- all with zero commission through the [**Born to Earn** program](https://charting.com/born-to-earn).
 
 ## Enabling Paid Access
 
@@ -2980,7 +2980,7 @@ You can change the pricing model of a post at any time:
 
 
 # Invite Traders & Friends
-Source: https://takeprofit.com/docs/guide/monetization-tools/Referral-program
+Source: https://charting.com/docs/guide/monetization-tools/Referral-program
 
 
 
@@ -2999,7 +2999,7 @@ Invite traders, friends, or followers to TakeProfit and earn from their activity
 Your unique referral link is located in your:
 
 > **Profile → Monetization Hub → Invite Friends**\
-> or visit [https://takeprofit.com/monetization](https://takeprofit.com/monetization)
+> or visit [https://charting.com/monetization](https://charting.com/monetization)
 
 Copy the link and share it anywhere — social, blog, chat, or embedded in your content.
 
@@ -3043,7 +3043,7 @@ Estimated earnings become withdrawable 60 days after the transaction (to cover c
 
 
 # Developing and Selling Indicators
-Source: https://takeprofit.com/docs/guide/monetization-tools/Sell-your-indicators
+Source: https://charting.com/docs/guide/monetization-tools/Sell-your-indicators
 
 
 
@@ -3055,7 +3055,7 @@ Whether you want to create fresh indicators from your own trading ideas, combine
 
 It also makes learning Indie more intuitive: you can ask for code examples, get explanations of technical logic, and follow best practices guided by AI.
 
-<Note>Dive deeper in the full guide: [MCP Server Guide](https://takeprofit.com/docs/indie/Mcp-server/Mcp-server-guide).</Note>
+<Note>Dive deeper in the full guide: [MCP Server Guide](https://charting.com/docs/indie/Mcp-server/Mcp-server-guide).</Note>
 
 ## Publish & Monetize Technical Indicators
 
@@ -3072,9 +3072,9 @@ Turn your Indie scripts into monthly income. Publish indicators on TakeProfit's 
 
 You can view all published indicators in two ways:
 
-1. **All published indicators in Community:** [https://takeprofit.com/indicators](https://takeprofit.com/indicators)\
+1. **All published indicators in Community:** [https://charting.com/indicators](https://charting.com/indicators)\
    Use filters like **Free** and **Paid** to browse specific categories.
-2. **Platform:** Open the platform at [https://takeprofit.com/platform](https://takeprofit.com/platform), click the **Explore** button inside the indicator picker dropdown.
+2. **Platform:** Open the platform at [https://charting.com/platform](https://charting.com/platform), click the **Explore** button inside the indicator picker dropdown.
 
 <video />
 
@@ -3084,12 +3084,12 @@ You can view all published indicators in two ways:
 
 To list your indicator on the Marketplace:
 
-1. Go to [https://takeprofit.com/platform](https://takeprofit.com/platform)
+1. Go to [https://charting.com/platform](https://charting.com/platform)
 2. Add your script under **My Indicators** via the IDE widget
 3. Open the indicator → click the **Publish** button
 
 > First time publishing? Follow this guide:\
-> [IDE Widget: Creating New Indicators](https://takeprofit.com/docs/guide/platform/ide-widget/IDE-overview#creating-new-indicators)
+> [IDE Widget: Creating New Indicators](https://charting.com/docs/guide/platform/ide-widget/IDE-overview#creating-new-indicators)
 
 ***
 
@@ -3142,7 +3142,7 @@ You can track all your indicators (Draft, Published, Rejected) in the **My Indic
 
 
 # Chart Features
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Chart-features
+Source: https://charting.com/docs/guide/platform/chart-widget/Chart-features
 
 
 
@@ -3201,7 +3201,7 @@ Plus utility tools: Magnet mode, Hide/Show, Sync, Lock, and Favorite.
 
 
 # Chart Settings
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Chart-settings
+Source: https://charting.com/docs/guide/platform/chart-widget/Chart-settings
 
 
 
@@ -3299,7 +3299,7 @@ Templates include visual settings, grid and crosshair styles, and general chart 
 
 
 # Chart Timeframes
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Chart-timeframes
+Source: https://charting.com/docs/guide/platform/chart-widget/Chart-timeframes
 
 
 
@@ -3341,7 +3341,7 @@ The chart automatically adjusts to the deepest available history for each timefr
 
 
 # Getting Started with Charts
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Chart-widget-overview
+Source: https://charting.com/docs/guide/platform/chart-widget/Chart-widget-overview
 
 
 
@@ -3375,7 +3375,7 @@ The Chart widget lets you add unlimited charts to your workspace. Place and scal
 
 
 # Drawing Tools Keyboard Shortcuts
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Drawing-Tools-Keybord-Shortcuts
+Source: https://charting.com/docs/guide/platform/chart-widget/Drawing-Tools-Keybord-Shortcuts
 
 
 
@@ -3467,7 +3467,7 @@ Source: https://takeprofit.com/docs/guide/platform/chart-widget/Drawing-Tools-Ke
 
 
 # Fibonacci Tools
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Fibonacci-tools
+Source: https://charting.com/docs/guide/platform/chart-widget/Fibonacci-tools
 
 
 
@@ -3709,7 +3709,7 @@ Plots **vertical** lines at Fibonacci intervals to highlight time windows where 
 
 
 # Freeform Drawing Tools
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Free-form-tools
+Source: https://charting.com/docs/guide/platform/chart-widget/Free-form-tools
 
 
 
@@ -3815,7 +3815,7 @@ The Polyline tool creates an open-ended series of connected line segments. Simil
 
 
 # Line Tools
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Line-tools
+Source: https://charting.com/docs/guide/platform/chart-widget/Line-tools
 
 
 
@@ -3887,7 +3887,7 @@ All line tools share these settings:
 
 
 # Measurement Tools
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Measurement-tools
+Source: https://charting.com/docs/guide/platform/chart-widget/Measurement-tools
 
 
 
@@ -3994,7 +3994,7 @@ All measurement tools share these settings:
 
 
 # Object Tree (Layers)
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Object-tree
+Source: https://charting.com/docs/guide/platform/chart-widget/Object-tree
 
 
 
@@ -4059,7 +4059,7 @@ Toggle different analytical layers:
 
 
 # Pattern Tools
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Pattern-tools
+Source: https://charting.com/docs/guide/platform/chart-widget/Pattern-tools
 
 
 
@@ -4208,7 +4208,7 @@ The number shown between B\&D represents the ratio of the CD leg relative to the
 **Fibonacci Percentages:**
 The values 127.2% and 161.8% are Fibonacci extension levels derived from mathematical relationships found throughout nature and markets. These specific ratios help determine the likely extension of the CD leg based on previous price movements.
 
-**Learn More:** For detailed trading strategies and practical examples of the ABCD pattern, check out our comprehensive guide at [Harmonic Pattern ABCD Education](https://takeprofit.com/posts/harmonic-pattern-abcd-education-english-52?via=mustermann84).
+**Learn More:** For detailed trading strategies and practical examples of the ABCD pattern, check out our comprehensive guide at [Harmonic Pattern ABCD Education](https://charting.com/posts/harmonic-pattern-abcd-education-english-52?via=mustermann84).
 
 ## Triangle Pattern
 
@@ -4304,11 +4304,11 @@ A systematic approach to market cycles based on Ralph Nelson Elliott's wave theo
   * **Sub-waves:** Marked as 1, 2, 3, 4, 5, a, b, c representing smaller waves inside the main waves
   * **Analysis Scope:** The pattern typically examines 600 previous bars to identify wave structures
 
-**Learn More:** For a comprehensive guide on Elliott Impulses with detailed examples and trading strategies, check out our in-depth tutorial at [MTC Education - Elliott Impulses](https://takeprofit.com/posts/mtc-education-elliott-impulses-38).
+**Learn More:** For a comprehensive guide on Elliott Impulses with detailed examples and trading strategies, check out our in-depth tutorial at [MTC Education - Elliott Impulses](https://charting.com/posts/mtc-education-elliott-impulses-38).
 
 
 # Shapes
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Shapes
+Source: https://charting.com/docs/guide/platform/chart-widget/Shapes
 
 
 
@@ -4538,7 +4538,7 @@ The Arc tool creates a curved segment with fill capability. Unlike the Curve too
 
 
 # Sharing Chart Widget
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Sharing-chart-widget
+Source: https://charting.com/docs/guide/platform/chart-widget/Sharing-chart-widget
 
 
 
@@ -4549,7 +4549,7 @@ You can easily share your chart with others — whether you're collaborating, sh
 ## Share your insights — and earn
 
 Use the **Share Chart** feature to send your chart to friends or the community. If they subscribe through your shared link, you earn a share of the revenue.\
-[Learn how monetization works →](https://takeprofit.com/monetization)
+[Learn how monetization works →](https://charting.com/monetization)
 
 ### Open the Share window
 
@@ -4582,7 +4582,7 @@ Click **Save as image** if you only need a screenshot.
 
 
 # Text Tools
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Text-tools
+Source: https://charting.com/docs/guide/platform/chart-widget/Text-tools
 
 
 
@@ -4707,7 +4707,7 @@ The Price Tag tool creates a labeled marker showing price information at specifi
 
 
 # Utility Tools
-Source: https://takeprofit.com/docs/guide/platform/chart-widget/Utility-tools
+Source: https://charting.com/docs/guide/platform/chart-widget/Utility-tools
 
 
 
@@ -4839,7 +4839,7 @@ Provides a quick way to clear your chart and start fresh
 
 
 # Feed Widget
-Source: https://takeprofit.com/docs/guide/platform/feed-widget/feed-widget
+Source: https://charting.com/docs/guide/platform/feed-widget/feed-widget
 
 
 
@@ -4897,7 +4897,7 @@ These improvements will be added in upcoming releases.
 
 
 # Sharing Financials Widget
-Source: https://takeprofit.com/docs/guide/platform/financials-widget/Sharing-financials-widget
+Source: https://charting.com/docs/guide/platform/financials-widget/Sharing-financials-widget
 
 
 
@@ -4910,7 +4910,7 @@ Just like with the [Chart Widget](/guide/platform/chart-widget/Sharing-chart-wid
 
 The interactive embedded version of the Financials Widget is designed to complement your analysis. It's perfect for illustrating earnings reports, valuation breakdowns, or comparative metrics directly inside your post.
 
-You can also monetize the traffic from shared links — [learn more here](https://takeprofit.com/monetization).
+You can also monetize the traffic from shared links — [learn more here](https://charting.com/monetization).
 
 ### Open the Share panel
 
@@ -4945,7 +4945,7 @@ Click **Save as image** to export a screenshot of the current widget view.
 
 
 # Financials Widget
-Source: https://takeprofit.com/docs/guide/platform/financials-widget/financials-widget
+Source: https://charting.com/docs/guide/platform/financials-widget/financials-widget
 
 
 
@@ -5053,7 +5053,7 @@ Presets offer curated combinations of financial metrics designed for specific an
 
 
 # Indicator Code Editor (IDE) Widget
-Source: https://takeprofit.com/docs/guide/platform/ide-widget/IDE-overview
+Source: https://charting.com/docs/guide/platform/ide-widget/IDE-overview
 
 
 
@@ -5142,7 +5142,7 @@ Linked charts have independent indicators. Although charts can sync for symbols 
 
 
 # Indicator Settings
-Source: https://takeprofit.com/docs/guide/platform/ide-widget/indicator-settings
+Source: https://charting.com/docs/guide/platform/ide-widget/indicator-settings
 
 
 
@@ -5199,7 +5199,7 @@ These flexible settings let you fine-tune both the logic and the appearance of y
 
 
 # LimeOrder Widget
-Source: https://takeprofit.com/docs/guide/platform/lime-widget/lime-widget-overview
+Source: https://charting.com/docs/guide/platform/lime-widget/lime-widget-overview
 
 
 
@@ -5244,7 +5244,7 @@ Please refer to [Lime Trading's technical documentation](https://lime.co/faq/).
 
 
 # Notes Widget
-Source: https://takeprofit.com/docs/guide/platform/notes-widget/notes-widget-overview
+Source: https://charting.com/docs/guide/platform/notes-widget/notes-widget-overview
 
 
 
@@ -5317,7 +5317,7 @@ For cryptocurrency traders:
 
 
 # Managing Stock Screener Results
-Source: https://takeprofit.com/docs/guide/platform/stock-screener/Managing-Stock-Screener-Results
+Source: https://charting.com/docs/guide/platform/stock-screener/Managing-Stock-Screener-Results
 
 
 
@@ -5450,7 +5450,7 @@ Click any stock in your results to instantly update linked charts, financials, a
 
 
 # Stock Screener Widget
-Source: https://takeprofit.com/docs/guide/platform/stock-screener/Stock-screener-overview
+Source: https://charting.com/docs/guide/platform/stock-screener/Stock-screener-overview
 
 
 
@@ -5515,7 +5515,7 @@ There are 4 ways to select stocks:
 
 
 # Stock Screener Sharing
-Source: https://takeprofit.com/docs/guide/platform/stock-screener/Stock-screener-sharing
+Source: https://charting.com/docs/guide/platform/stock-screener/Stock-screener-sharing
 
 
 
@@ -5527,7 +5527,7 @@ Sharing your custom stock screeners with the TakeProfit community allows you to 
 
 * Only custom screeners can be shared (built-in screeners cannot be shared)
 * Screeners saved in "My Screens" and publicly shared screeners are separate entities
-* View your published screeners on your profile page: `https://takeprofit.com/@YourUsername/screeners`.
+* View your published screeners on your profile page: `https://charting.com/@YourUsername/screeners`.
 
 ## Creating a Shareable Screener
 
@@ -5563,17 +5563,17 @@ Sharing your custom stock screeners with the TakeProfit community allows you to 
 
 ## Monetization Opportunity
 
-Published screeners include your referral link, creating potential earnings through the [TakeProfit Referral Program](https://takeprofit.com/monetization) when:
+Published screeners include your referral link, creating potential earnings through the [charting.com Referral Program](https://charting.com/monetization) when:
 
 * Users register through your screener link
 * They subscribe to TakeProfit
 * They make other purchases on the platform
 
-<Note> Check out the screeners that have already been created so you don't duplicate your screening strategy. You can view existing custom screeners here: [https://takeprofit.com/screens](https://takeprofit.com/screens).</Note>
+<Note> Check out the screeners that have already been created so you don't duplicate your screening strategy. You can view existing custom screeners here: [https://charting.com/screens](https://charting.com/screens).</Note>
 
 
 # Watchlist Features
-Source: https://takeprofit.com/docs/guide/platform/watchlist-widget/Creating-and-managing-watchlist
+Source: https://charting.com/docs/guide/platform/watchlist-widget/Creating-and-managing-watchlist
 
 
 
@@ -5626,7 +5626,7 @@ These shortcuts make it significantly easier to manage multiple instruments simu
 
 
 # Watchlist Display Options
-Source: https://takeprofit.com/docs/guide/platform/watchlist-widget/Watchlist-display-options
+Source: https://charting.com/docs/guide/platform/watchlist-widget/Watchlist-display-options
 
 
 
@@ -5685,7 +5685,7 @@ Sharing functionality is currently under development.
 
 
 # null
-Source: https://takeprofit.com/docs/indie/Algorithms-for-series-processing
+Source: https://charting.com/docs/indie/Algorithms-for-series-processing
 
 Implementation guide for time-series algorithms in Indie. Learn @algorithm decorators, SeriesF/MutSeriesF types, and sliding window techniques for market data processing.
 
@@ -6111,7 +6111,7 @@ def Main(self):
 
 
 # null
-Source: https://takeprofit.com/docs/indie/Changelog
+Source: https://charting.com/docs/indie/Changelog
 
 Version history and migration guides for Indie programming language. Documents language changes, new features, and deprecations for Indie
 
@@ -6430,7 +6430,7 @@ All notable changes to the Indie language project.
 <Update label="03 Mar '23" description="v1.2.0">
   #### Added
 
-  * The first chapters of Indie documentation were published on `https://takeprofit.com/docs/indie/`.
+  * The first chapters of Indie documentation were published on `https://charting.com/docs/indie/`.
 </Update>
 
 <Update label="01 Feb '23" description="v1.1.0">
@@ -6469,7 +6469,7 @@ All notable changes to the Indie language project.
 
 
 # Built-in indicators
-Source: https://takeprofit.com/docs/indie/Code-examples/built-in-indicators
+Source: https://charting.com/docs/indie/Code-examples/built-in-indicators
 
 Comprehensive collection of trading indicator implementations in Indie. Includes complete code examples with decorators, parameters, and return types for technical analysis.
 
@@ -9002,7 +9002,7 @@ class Main(MainContext):
 
 
 # Common drawing patterns
-Source: https://takeprofit.com/docs/indie/Code-examples/common-drawing-patterns
+Source: https://charting.com/docs/indie/Code-examples/common-drawing-patterns
 
 
 
@@ -9410,7 +9410,7 @@ class Main(MainContext):
 
 
 # Educational indicators
-Source: https://takeprofit.com/docs/indie/Code-examples/educational-indicators
+Source: https://charting.com/docs/indie/Code-examples/educational-indicators
 
 Educational implementation examples for TakeProfit indicators. Learn to build custom SMA with series length, generic types, and stateful algorithms in Indie.
 
@@ -10028,7 +10028,7 @@ With plot display options, you have more options to customize the appearance of 
 
 
 # null
-Source: https://takeprofit.com/docs/indie/Data-types-in-Indie
+Source: https://charting.com/docs/indie/Data-types-in-Indie
 
 Technical guide to Indie's data types including generics, series containers, and context classes. Detailed explanation of type system constraints and usage.
 
@@ -10161,7 +10161,7 @@ There is a `indie.Algorithm` base class. All algorithms from `indie.algorithms` 
 
 
 # null
-Source: https://takeprofit.com/docs/indie/How-Indies-syntactic-sugar-works
+Source: https://charting.com/docs/indie/How-Indies-syntactic-sugar-works
 
 Comprehensive guide to Indie's syntactic sugar transformations. Explains Main function/class definitions, @algorithm decorator, and .new() method implementations.
 
@@ -10431,7 +10431,7 @@ NOTE that in the Indie (since version 4) it is allowed to call `Context.calc_on`
 
 
 # Indicator Code Structure
-Source: https://takeprofit.com/docs/indie/Indicator-code-structure
+Source: https://charting.com/docs/indie/Indicator-code-structure
 
 Reference guide for structuring Indie indicators. Details code organization, imports, helper functions, and Main entry points with practical examples.
 
@@ -10691,7 +10691,7 @@ also other decorators could be added here, for example:
 
 
 # null
-Source: https://takeprofit.com/docs/indie/Input-parameters
+Source: https://charting.com/docs/indie/Input-parameters
 
 Reference guide for input parameters in Indie indicators. Covers @param decorators, parameter types, and configuration with practical examples.
 
@@ -10742,7 +10742,7 @@ Indie supports several types of input parameters, they are:
 
 
 # null
-Source: https://takeprofit.com/docs/indie/Language-differences-with-Python
+Source: https://charting.com/docs/indie/Language-differences-with-Python
 
 Reference for Indie vs Python syntax differences. Covers type system, variable scoping, supported features, and sandbox restrictions.
 
@@ -10925,7 +10925,7 @@ For example file and socket I/O is not allowed, execution time and memory are li
 
 
 # Overview
-Source: https://takeprofit.com/docs/indie/Library-reference-overview
+Source: https://charting.com/docs/indie/Library-reference-overview
 
 
 
@@ -10985,7 +10985,7 @@ contain features adapted from Python's standard libraries.
 
 
 # Builtins
-Source: https://takeprofit.com/docs/indie/Library-reference/builtins
+Source: https://charting.com/docs/indie/Library-reference/builtins
 
 Language reference for Indie built-in functions and types. Comprehensive documentation of supported operations, type system, and standard methods.
 
@@ -12429,7 +12429,7 @@ Built-in Indie type (similar to Python's).
 
 
 # Package datetime
-Source: https://takeprofit.com/docs/indie/Library-reference/package-datetime
+Source: https://charting.com/docs/indie/Library-reference/package-datetime
 
 Reference documentation for Indie datetime package. Covers datetime, time, and timedelta types with field definitions and method specifications.
 
@@ -12725,7 +12725,7 @@ A timedelta object represents a duration, the difference between two datetimes.
 
 
 # Package indie
-Source: https://takeprofit.com/docs/indie/Library-reference/package-indie
+Source: https://charting.com/docs/indie/Library-reference/package-indie
 
 Complete reference for Indie language core package. Documents types, decorators, and functions used in technical trading indicator development.
 
@@ -14581,7 +14581,7 @@ Enum-like class with constants for time frame units.
 
 
 # Package indie.algorithms
-Source: https://takeprofit.com/docs/indie/Library-reference/package-indie-algorithms
+Source: https://charting.com/docs/indie/Library-reference/package-indie-algorithms
 
 Reference documentation for indie.algorithms - a core package with trading algorithms for TakeProfit's Indie programming language. Includes inheritance models and calculation methods.
 
@@ -18892,7 +18892,7 @@ Weighted moving average algorithm. Read [here](/indie/Algorithms-for-series-proc
 
 
 # Package indie.color
-Source: https://takeprofit.com/docs/indie/Library-reference/package-indie-color
+Source: https://charting.com/docs/indie/Library-reference/package-indie-color
 
 Library reference for indie.color package. Comprehensive documentation of built-in colors, RGBA function, and Color type implementation for Indie programming language.
 
@@ -19028,7 +19028,7 @@ Package for builtin colors and `rgba` function.
 
 
 # Package indie.drawings
-Source: https://takeprofit.com/docs/indie/Library-reference/package-indie-drawings
+Source: https://charting.com/docs/indie/Library-reference/package-indie-drawings
 
 
 
@@ -19572,7 +19572,7 @@ Vertical anchor point for relative positioning.
 
 
 # Package indie.math
-Source: https://takeprofit.com/docs/indie/Library-reference/package-indie-math
+Source: https://charting.com/docs/indie/Library-reference/package-indie-math
 
 
 
@@ -19734,7 +19734,7 @@ Utility functions for simple calculations in Indie indicators.
 
 
 # Package indie.plot
-Source: https://takeprofit.com/docs/indie/Library-reference/package-indie-plot
+Source: https://charting.com/docs/indie/Library-reference/package-indie-plot
 
 
 
@@ -20681,7 +20681,7 @@ Enum-like class with constants of marker styles.
 
 
 # Package indie.schedule
-Source: https://takeprofit.com/docs/indie/Library-reference/package-indie-schedule
+Source: https://charting.com/docs/indie/Library-reference/package-indie-schedule
 
 Library reference for indie.schedule package. Covers scheduling rules, weekday enums, and time-based conditions. Includes Schedule, ScheduleRule, and built-in constants
 
@@ -20877,7 +20877,7 @@ Enum-like class with constants for days of week.
 
 
 # Package math
-Source: https://takeprofit.com/docs/indie/Library-reference/package-math
+Source: https://charting.com/docs/indie/Library-reference/package-math
 
 
 
@@ -21305,7 +21305,7 @@ Math package.
 
 
 # Package sortedcontainers
-Source: https://takeprofit.com/docs/indie/Library-reference/package-sortedcontainers
+Source: https://charting.com/docs/indie/Library-reference/package-sortedcontainers
 
 
 
@@ -21390,7 +21390,7 @@ List that holds values in sorted order.
 
 
 # Package statistics
-Source: https://takeprofit.com/docs/indie/Library-reference/package-statistics
+Source: https://charting.com/docs/indie/Library-reference/package-statistics
 
 Reference guide for Indie’s statistics package. Includes mean, fmean, and median functions for numerical data analysis and aggregation in Indie.
 
@@ -21546,7 +21546,7 @@ Statistics package.
 
 
 # MCP Server Setup Guide
-Source: https://takeprofit.com/docs/indie/Mcp-server/Mcp-server-guide
+Source: https://charting.com/docs/indie/Mcp-server/Mcp-server-guide
 
 
 
@@ -21919,7 +21919,7 @@ Once you receive generated code, test it by pasting it into [the IDE widget](/gu
 
 
 # Data plotting - lines, columns, etc.
-Source: https://takeprofit.com/docs/indie/Plotting-and-drawing/Data-plotting-lines-columns-etc
+Source: https://charting.com/docs/indie/Plotting-and-drawing/Data-plotting-lines-columns-etc
 
 
 
@@ -22106,7 +22106,7 @@ Now it is much easier to detect line crosses, even if the crosses are very weak.
 
 We created an SMA Crossing indicator. To highlight crossovers visually, let’s build a supporting indicator with columns in a separate pane.
 
-An indicator by [mustermann84](https://takeprofit.com/@mustermann84) on our marketplace is free: [Simple Crossover Signal Bars](https://takeprofit.com/indicator/simple-crossover-signal-bars-for-visual-backtesting-16?via=amant).
+An indicator by [mustermann84](https://charting.com/@mustermann84) on our marketplace is free: [Simple Crossover Signal Bars](https://charting.com/indicator/simple-crossover-signal-bars-for-visual-backtesting-16?via=amant).
 
 Here’s its code:
 
@@ -22199,7 +22199,7 @@ We hope this guide helps you make the most of Indie’s plot styles when creatin
 
 
 # Drawings - line segments, labels
-Source: https://takeprofit.com/docs/indie/Plotting-and-drawing/Drawings-lines-labels
+Source: https://charting.com/docs/indie/Plotting-and-drawing/Drawings-lines-labels
 
 
 
@@ -22493,7 +22493,7 @@ def rainbow_color(i: int, total: int) -> tuple[int, int, int]:
 
 
 # Fills, levels and bands
-Source: https://takeprofit.com/docs/indie/Plotting-and-drawing/Fills-levels-and-bands
+Source: https://charting.com/docs/indie/Plotting-and-drawing/Fills-levels-and-bands
 
 
 
@@ -22647,7 +22647,7 @@ def Main(self):
 
 
 # Overview
-Source: https://takeprofit.com/docs/indie/Plotting-and-drawing/Plotting-and-drawing-overview
+Source: https://charting.com/docs/indie/Plotting-and-drawing/Plotting-and-drawing-overview
 
 
 
@@ -22697,7 +22697,7 @@ flowchart TD
 
 
 # null
-Source: https://takeprofit.com/docs/indie/Quick-start
+Source: https://charting.com/docs/indie/Quick-start
 
 Step-by-step guide to Indie indicators. Write and customize technical indicators using @indicator, SMA algorithms, dynamic colors, and configurable input parameters.
 
@@ -22877,7 +22877,7 @@ More info about input parameters in [this](/indie/Input-parameters) chapter.
 
 
 # null
-Source: https://takeprofit.com/docs/indie/Request-additional-instruments
+Source: https://charting.com/docs/indie/Request-additional-instruments
 
 Guide to requesting additional instruments in Indie indicators. Learn to use @sec_context, SecContext, and Context.calc_on() for multi-timeframe analysis.
 
@@ -22943,7 +22943,7 @@ instrument.
 
 
 # null
-Source: https://takeprofit.com/docs/indie/Schedules-and-Trading-Sessions
+Source: https://charting.com/docs/indie/Schedules-and-Trading-Sessions
 
 Technical documentation for Indie trading schedules. Covers schedule rules, trading sessions, and time period management features.
 
@@ -23089,7 +23089,7 @@ If `pre_market` is empty, the `is_first_in_session` and `is_first_in_regular_ses
 
 
 # What is Indie?
-Source: https://takeprofit.com/docs/indie/What-is-Indie
+Source: https://charting.com/docs/indie/What-is-Indie
 
 Learn Indie scripting language - Python-style code for trading. Build indicators, and automate strategies in TakeProfit. Tutorials, documentation, and real examples for building custom indicators and algo trading systems.
 
